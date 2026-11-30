@@ -166,7 +166,7 @@ Do **not** add an `lsp.intlayer-lsp.binary` override — it replaces the extensi
    ```tsx
    const content = useIntlayer("home");
    // …
-   <h3>{content.showcase.projects.link.title}</h3>
+   <h3>{content.hero.title}</h3>
    ```
 
 4. Try:
@@ -175,7 +175,7 @@ Do **not** add an `lsp.intlayer-lsp.binary` override — it replaces the extensi
    - Hover on a field usage → translated values.
    - Type `useIntlayer("` → dictionary key completion.
    - Use an undeclared key → warning diagnostic.
-   - Inlay hints appear after `content.showcase.projects.link.title` and after `t({...})` in content files.
+   - Inlay hints appear after `content.hero.title` and after `t({...})` in content files.
 
 The server is monorepo-aware: it resolves the closest `intlayer.config.*` to each file, so multiple packages in one workspace use their own dictionaries.
 
